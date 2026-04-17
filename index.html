@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kumar Sudu — Developer portfolio showcasing innovative projects in cloud, AI, and full-stack development.">
+    <title>Kumar Sudu | Developer Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Phosphor Icons -->
+    <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.0.3/src/regular/style.css">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Animated background particles -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav id="main-nav">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>KS<span class="logo-bracket"> /&gt;</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle navigation menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Available for new projects
+            </div>
+            <h1 class="hero-title">
+                <span class="hero-greeting">Hello, I'm</span>
+                <span class="hero-name">Kumar Sudu</span>
+                <span class="hero-role" id="typed-role"></span>
+            </h1>
+            <p class="hero-description">
+                I build exceptional digital experiences that live at the intersection of
+                <strong>design</strong> and <strong>technology</strong>. Passionate about creating
+                scalable solutions with modern tools.
+            </p>
+            <div class="hero-cta">
+                <a href="#projects" class="btn btn-primary">
+                    <i class="ph ph-rocket-launch"></i>
+                    View My Work
+                </a>
+                <a href="#contact" class="btn btn-outline">
+                    <i class="ph ph-envelope-simple"></i>
+                    Get In Touch
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-count="5">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Projects</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="3">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Years Exp.</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-count="10">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Technologies</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="hero-avatar-wrapper">
+                <div class="avatar-ring"></div>
+                <div class="avatar-ring ring-2"></div>
+                <div class="avatar-placeholder">
+                    <span>KS</span>
+                </div>
+            </div>
+            <div class="floating-card card-1">
+                <i class="ph ph-code"></i>
+                <span>Full-Stack</span>
+            </div>
+            <div class="floating-card card-2">
+                <i class="ph ph-cloud"></i>
+                <span>Cloud</span>
+            </div>
+            <div class="floating-card card-3">
+                <i class="ph ph-brain"></i>
+                <span>AI / ML</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Who I Am</span>
+                <h2 class="section-title">About Me</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        I'm a developer who thrives on turning complex problems into elegant,
+                        user-friendly solutions. With experience spanning cloud architecture,
+                        AI integrations, and full-stack development, I bring a holistic approach
+                        to every project.
+                    </p>
+                    <p>
+                        When I'm not coding, you'll find me exploring new technologies,
+                        contributing to open-source projects, or sharing knowledge through
+                        technical writing and mentorship.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="ph ph-lightning"></i>
+                            <div>
+                                <h4>Fast Learner</h4>
+                                <p>Quickly adapt to new technologies and frameworks</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="ph ph-puzzle-piece"></i>
+                            <div>
+                                <h4>Problem Solver</h4>
+                                <p>Break down complex challenges into manageable solutions</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="ph ph-users-three"></i>
+                            <div>
+                                <h4>Team Player</h4>
+                                <p>Collaborate effectively across cross-functional teams</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="code-window">
+                        <div class="window-header">
+                            <div class="window-dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <span class="window-title">about.json</span>
+                        </div>
+                        <div class="window-body">
+                            <pre><code>{
+  <span class="json-key">"name"</span>: <span class="json-string">"Kumar Sudu"</span>,
+  <span class="json-key">"role"</span>: <span class="json-string">"Developer"</span>,
+  <span class="json-key">"location"</span>: <span class="json-string">"United States"</span>,
+  <span class="json-key">"passions"</span>: [
+    <span class="json-string">"Cloud Architecture"</span>,
+    <span class="json-string">"AI/ML"</span>,
+    <span class="json-string">"Open Source"</span>
+  ],
+  <span class="json-key">"currently_learning"</span>:
+    <span class="json-string">"Google ADK"</span>,
+  <span class="json-key">"fun_fact"</span>:
+    <span class="json-string">"I automate everything"</span>
+}</code></pre>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">My Work</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">A selection of projects I've built — each one crafted with care and attention to detail.</p>
+            </div>
+            <div class="projects-grid">
+
+                <!-- Project 1 -->
+                <article class="project-card" id="project-1">
+                    <div class="project-image">
+                        <div class="project-image-placeholder gradient-1">
+                            <i class="ph ph-brain"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" aria-label="View live demo">
+                                <i class="ph ph-arrow-square-out"></i>
+                            </a>
+                            <a href="#" class="project-link" aria-label="View source code">
+                                <i class="ph ph-github-logo"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Google ADK</span>
+                            <span class="tag">Vertex AI</span>
+                        </div>
+                        <h3 class="project-title">AI Agent Platform</h3>
+                        <p class="project-description">
+                            An intelligent multi-agent system built with Google ADK, featuring
+                            router agents, tool integrations, and real-time analytics dashboards.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card" id="project-2">
+                    <div class="project-image">
+                        <div class="project-image-placeholder gradient-2">
+                            <i class="ph ph-cloud"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" aria-label="View live demo">
+                                <i class="ph ph-arrow-square-out"></i>
+                            </a>
+                            <a href="#" class="project-link" aria-label="View source code">
+                                <i class="ph ph-github-logo"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">GCP</span>
+                            <span class="tag">Terraform</span>
+                            <span class="tag">Docker</span>
+                        </div>
+                        <h3 class="project-title">Cloud Infrastructure Toolkit</h3>
+                        <p class="project-description">
+                            A comprehensive IaC toolkit for provisioning and managing
+                            cloud resources with automated CI/CD pipelines and monitoring.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card" id="project-3">
+                    <div class="project-image">
+                        <div class="project-image-placeholder gradient-3">
+                            <i class="ph ph-chart-line-up"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" aria-label="View live demo">
+                                <i class="ph ph-arrow-square-out"></i>
+                            </a>
+                            <a href="#" class="project-link" aria-label="View source code">
+                                <i class="ph ph-github-logo"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">BigQuery</span>
+                            <span class="tag">Python</span>
+                            <span class="tag">Looker</span>
+                        </div>
+                        <h3 class="project-title">Data Analytics Dashboard</h3>
+                        <p class="project-description">
+                            End-to-end data pipeline with real-time analytics, custom
+                            visualizations, and automated reporting for business insights.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Project 4 -->
+                <article class="project-card" id="project-4">
+                    <div class="project-image">
+                        <div class="project-image-placeholder gradient-4">
+                            <i class="ph ph-terminal-window"></i>
+                        </div>
+                        <div class="project-overlay">
+                            <a href="#" class="project-link" aria-label="View live demo">
+                                <i class="ph ph-arrow-square-out"></i>
+                            </a>
+                            <a href="#" class="project-link" aria-label="View source code">
+                                <i class="ph ph-github-logo"></i>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">Node.js</span>
+                            <span class="tag">React</span>
+                            <span class="tag">MongoDB</span>
+                        </div>
+                        <h3 class="project-title">Developer Collaboration Hub</h3>
+                        <p class="project-description">
+                            A real-time collaboration platform for developers with code sharing,
+                            live editing, project management, and integrated chat features.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Tech Stack</span>
+                <h2 class="section-title">Skills & Tools</h2>
+                <div class="section-line"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="ph ph-code"></i>
+                        Languages
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-chip">Python</div>
+                        <div class="skill-chip">JavaScript</div>
+                        <div class="skill-chip">TypeScript</div>
+                        <div class="skill-chip">SQL</div>
+                        <div class="skill-chip">HTML/CSS</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="ph ph-layout"></i>
+                        Frameworks
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-chip">React</div>
+                        <div class="skill-chip">Next.js</div>
+                        <div class="skill-chip">Node.js</div>
+                        <div class="skill-chip">FastAPI</div>
+                        <div class="skill-chip">Google ADK</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="ph ph-cloud"></i>
+                        Cloud & DevOps
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-chip">Google Cloud</div>
+                        <div class="skill-chip">Docker</div>
+                        <div class="skill-chip">Terraform</div>
+                        <div class="skill-chip">CI/CD</div>
+                        <div class="skill-chip">BigQuery</div>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3 class="category-title">
+                        <i class="ph ph-wrench"></i>
+                        Tools
+                    </h3>
+                    <div class="skill-items">
+                        <div class="skill-chip">Git</div>
+                        <div class="skill-chip">VS Code</div>
+                        <div class="skill-chip">Figma</div>
+                        <div class="skill-chip">Postman</div>
+                        <div class="skill-chip">Linux</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-container">
+            <div class="section-header">
+                <span class="section-tag">Let's Connect</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="section-line"></div>
+                <p class="section-subtitle">
+                    Have a project in mind or just want to chat? I'd love to hear from you.
+                </p>
+            </div>
+            <div class="contact-content">
+                <form id="contact-form" class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" placeholder="John Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group full-width">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+                        <i class="ph ph-paper-plane-tilt"></i>
+                        Send Message
+                    </button>
+                </form>
+                <div class="contact-info">
+                    <div class="info-card">
+                        <i class="ph ph-envelope-simple"></i>
+                        <h4>Email</h4>
+                        <a href="mailto:hello@kumarsudu.com">hello@kumarsudu.com</a>
+                    </div>
+                    <div class="info-card">
+                        <i class="ph ph-map-pin"></i>
+                        <h4>Location</h4>
+                        <p>United States</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="GitHub" id="social-github">
+                            <i class="ph ph-github-logo"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn" id="social-linkedin">
+                            <i class="ph ph-linkedin-logo"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter" id="social-twitter">
+                            <i class="ph ph-twitter-logo"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="main-footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <a href="#" class="nav-logo">
+                    <span class="logo-bracket">&lt;</span>KS<span class="logo-bracket"> /&gt;</span>
+                </a>
+                <p>Building the future, one line at a time.</p>
+            </div>
+            <div class="footer-right">
+                <p>&copy; 2026 Kumar Sudu. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top">
+        <i class="ph ph-caret-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
